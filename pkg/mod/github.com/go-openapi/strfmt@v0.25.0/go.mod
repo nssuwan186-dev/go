@@ -6,10 +6,10 @@ require (
 	github.com/go-viper/mapstructure/v2 v2.4.0
 	github.com/google/uuid v1.6.0
 	github.com/oklog/ulid v1.3.1
-	go.mongodb.org/mongo-driver v1.17.6
-	golang.org/x/net v0.46.0
+	go.mongodb.org/mongo-driver v1.17.7
+	golang.org/x/net v0.55.0
 )
 
-require golang.org/x/text v0.30.0 // indirect
+require golang.org/x/text v0.37.0 // indirect
 
-go 1.24.0
+go 1.25.0
